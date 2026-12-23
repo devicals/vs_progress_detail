@@ -1,0 +1,44 @@
+[
+  {
+    "Entry": "gml_GlobalScript_define_options",
+    "Type": 1,
+    "Find": "for (var i = 0; i < array_length(global.system_options); i++)",
+    "ExternalFile": "define_options_progress.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_o_options2025_Step_0",
+    "Type": 1,
+    "Find": "sel_option = global.system_options[global.options_categories[tab].options[cursor_pos]];",
+    "ExternalFile": "options_step_progress_warn.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_o_options2025_Draw_0",
+    "Type": 1,
+    "Find": "draw_text_o(this_x + 98, this_y + 3, this_option.name);",
+    "ExternalFile": "options_draw_name.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_o_options2025_Draw_0",
+    "Type": 1,
+    "Find": "draw_sprite(sp_newopt_cursors, 0, this_x + 23, this_y + 12);",
+    "ExternalFile": "options_draw_cursors.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_o_options2025_Draw_0",
+    "Type": 1,
+    "Find": "draw_text_o(this_x + 98, this_y + 13, value);",
+    "ExternalFile": "options_draw_value.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_cc_Draw_0",
+    "Type": 1,
+    "Find": "if (variable_instance_exists(self, \"mod_en_evildawn_hpbar_alpha\"))",
+    "ExternalFile": "cc_draw0_progress.gml",
+    "OnMiss": "Error"
+  }
+]
